@@ -304,5 +304,26 @@
    "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1795574683917-dnno6w01vq.webp",
    "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1795574685573-4c5sxddxdcn.webp"
   ]
+ },
+ "cmxdg3nb200005maw7i6t8tit": {
+  "status": "ready",
+  "src": "cutouts/cmxdg3nb200005maw7i6t8tit.webp",
+  "w": 1400,
+  "h": 862,
+  "from": "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658528354-208mkras8rc.webp",
+  "photo": null,
+  "own": true,
+  "own_id": "a24fbbb1ac0756a7",
+  "model": "own",
+  "made": "2026-12-08",
+  "v": 4,
+  "tried": [
+   "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658466678-hcvxqiec85a.webp",
+   "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658468497-5fdbwbvaoi5.webp",
+   "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658469865-oo8ac9o4ida.webp",
+   "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658471158-chc9ksfkwjj.webp",
+   "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658473342-4s6q99olcjt.webp",
+   "https://jgefcxlxalngakklgjtx.supabase.co/storage/v1/object/public/car-images/1796658474688-6r1rxhy2tbw.webp"
+  ]
  }
 }
